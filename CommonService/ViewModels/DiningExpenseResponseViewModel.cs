@@ -1,0 +1,16 @@
+﻿using Common.Models;
+using Common.ViewModels;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CommonService.ViewModels
+{
+    public class DiningExpenseResponseViewModel
+    {
+        public List<DiningExpenseDetailsViewModel> Data { get; set; }
+        public MonthYearSelector MonthYearSelector { get; set; }
+    }
+}

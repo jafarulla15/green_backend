@@ -1,0 +1,21 @@
+Server Side -------------------
+
+Every API Program.cs file
+	--change JWT authority
+
+CommonService -> Functions ---> ApiHelper.cs
+	---gatewayUri;
+
+For Database change:
+	Every Api appsettings.json
+	-- change connectionString
+
+
+
+
+
+Client Side -------------------
+app.js file
+	---getApiUrl(),
+	---getIdentityApiUrl();
+
